@@ -1,5 +1,5 @@
-//Garrieth Crockett 05/19/2026
-// This application prints "Hello, World!" and the numbers 0 to 9.
+// [Your Name] - [Date]
+// This application prints "Hello, World!" and the numbers 0 to 9. It does not print squares.
 
 console.log("Hello world!");
 
